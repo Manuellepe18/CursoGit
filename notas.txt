@@ -1,0 +1,5 @@
+mi primer proyecto con Git.
+
+hoy aprendí a crear un repositorio,
+
+ Este es mi primer archivo controlado por Git.
