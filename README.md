@@ -2,6 +2,7 @@
 
 Este repositorio hace parte de mi aprenidzaje en git
 
-Autor Manuel Peña
+Autor Manuel Peña - Rama Main
 
 Aprendiendo git con laboratorios practicos
+
