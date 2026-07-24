@@ -2,11 +2,7 @@
 
 Este repositorio hace parte de mi aprenidzaje en git
 
-<<<<<<< HEAD
-Autor Manuel Peña - Rama Main
-=======
-Autor Manuel Peña - Rama Desarrollo
->>>>>>> desarrollo
+Autor Manuel Peña - ing. software
 
 Aprendiendo git con laboratorios practicos
 
